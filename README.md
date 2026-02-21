@@ -37,6 +37,8 @@ Or run manually:
 - **Geofencing**: Tracks location relative to home.
 - **Offline Mode**: Core features work without internet.
 - **PWA**: Installable app.
+## AI 
+ - Download ollama model locally in laptop(ollama qwen2.5:3b
 
 ## Tech Stack
 - Frontend: React, Vite, TailwindCSS, Face-API.js, Leaflet
