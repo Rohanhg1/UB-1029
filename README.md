@@ -1,4 +1,4 @@
-# AI Dementia Guardian
+# AI Memory Lens
 
 A Progressive Web App (PWA) designed to assist dementia patients with face recognition, conversation summaries, and geofence safety.
 
